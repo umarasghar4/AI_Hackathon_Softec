@@ -1,0 +1,98 @@
+================================================================================
+  🎯 OPPORTUNITY INBOX COPILOT - START HERE
+================================================================================
+
+Welcome! Here's how to run the system:
+
+================================================================================
+  OPTION 1: DEMO (Recommended - No API key needed)
+================================================================================
+
+Run this command in PowerShell:
+    python demo_launcher.py
+
+This shows all features with mock data:
+✅ Email extraction & spam filtering
+✅ Deterministic scoring (Fit × 0.40 + Urgency × 0.35 + Completeness × 0.25)
+✅ Ranked opportunities with explanations
+✅ Interactive checklists
+
+================================================================================
+  OPTION 2: WEB APP (No API key for demo data)
+================================================================================
+
+Run this command in PowerShell:
+    streamlit run streamlit_app.py
+
+Then open: http://localhost:8501
+
+Features:
+✅ Sidebar form to customize student profile
+✅ Paste emails to rank
+✅ Load demo data with one click
+✅ Interactive score breakdowns
+✅ Download results (JSON & Text)
+
+================================================================================
+  OPTION 3: WITH REAL DATA (Requires API key)
+================================================================================
+
+1. Get API key from: https://console.anthropic.com/
+
+2. Set environment variable in PowerShell:
+   $env:ANTHROPIC_API_KEY="sk-ant-xxxxxxxxxxxxx"
+
+3. Run:
+   python opportunity_copilot.py
+
+================================================================================
+  📁 Project Files
+================================================================================
+
+opportunity_copilot.py     - Core library (extraction, scoring, output)
+streamlit_app.py           - Web interface
+demo_launcher.py           - Demo with mock data (RECOMMENDED)
+test_examples.py           - Test cases
+run_streamlit.bat          - Windows launcher for web app
+run_streamlit.sh           - Mac/Linux launcher for web app
+
+================================================================================
+  🚀 QUICK COMMANDS
+================================================================================
+
+Demo (easiest):
+    python demo_launcher.py
+
+Web app:
+    streamlit run streamlit_app.py
+
+With API key:
+    $env:ANTHROPIC_API_KEY="your-key"; python opportunity_copilot.py
+
+================================================================================
+  ❓ TROUBLESHOOTING
+================================================================================
+
+Q: "Could not resolve authentication method" error
+A: Your API key is not set. Use Option 1 or 2 (no key needed).
+
+Q: Unicode/emoji encoding errors
+A: Already fixed! Make sure you're using the latest files.
+
+Q: Module not found errors
+A: Install dependencies: pip install -r requirements.txt
+
+Q: Streamlit won't start
+A: Try: python -m streamlit run streamlit_app.py
+
+================================================================================
+  📖 DOCUMENTATION
+================================================================================
+
+README.md             - Full documentation
+QUICKSTART.md         - Quick start guide
+ARCHITECTURE.md       - System design
+ADVANCED_GUIDE.md     - Advanced usage
+STREAMLIT_GUIDE.md    - Web app guide
+
+================================================================================
